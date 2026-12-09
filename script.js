@@ -51,11 +51,6 @@
   // card spotlight
   $$('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
 
-  // photo tilt
-  const ph=$('#tiltPhoto'),hv=$('.hero-visual');
-  if(!reduce&&matchMedia('(pointer:fine)').matches){hv.addEventListener('pointermove',e=>{const r=hv.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
-    ph.style.transform=`rotateY(${x*16}deg) rotateX(${-y*16}deg)`});hv.addEventListener('pointerleave',()=>ph.style.transform='');}
-
   // copy email
   $('#copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#emailTxt').textContent);toast('Email copied ✓')}catch(e){toast('Copy failed, please select it')}});
   let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),1800)}

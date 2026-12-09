@@ -74,15 +74,11 @@ h1{font-size:clamp(2.8rem,6.5vw,5rem);margin:20px 0 10px}
 .socials a{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--muted);transition:.25s;text-decoration:none}
 .socials a:hover{color:var(--a1);transform:translateY(-3px);border-color:var(--a1)}
 .socials.center{justify-content:center}.socials.center a{width:auto;padding:0 18px;font-weight:600;font-size:.9rem}
-.hero-visual{position:relative;display:flex;justify-content:center;perspective:900px}
-.photo-ring{position:relative;width:min(360px,72vw);aspect-ratio:1;border-radius:36% 64% 58% 42%/45% 40% 60% 55%;padding:6px;background:conic-gradient(from var(--ang,0deg),var(--a1),var(--a2),var(--a1));animation:morph 12s ease-in-out infinite,spin 8s linear infinite;transition:transform .2s ease-out;transform-style:preserve-3d}
-@property --ang{syntax:"<angle>";initial-value:0deg;inherits:false}
-@keyframes spin{to{--ang:360deg}}
-@keyframes morph{50%{border-radius:58% 42% 40% 60%/55% 60% 40% 45%}}
-.photo-ring img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block;background:var(--bg2)}
-.chip{position:absolute;padding:8px 14px;border-radius:12px;background:color-mix(in srgb,var(--bg2) 85%,transparent);border:1px solid var(--line);backdrop-filter:blur(10px);font-size:.82rem;font-weight:600;box-shadow:var(--shadow);animation:bob 5s ease-in-out infinite}
-.c1{top:8%;left:0}.c2{bottom:14%;right:-2%;animation-delay:-1.6s}.c3{bottom:2%;left:8%;animation-delay:-3.2s}
-@keyframes bob{50%{transform:translateY(-10px)}}
+.hero-visual{display:flex;flex-direction:column;align-items:center;gap:26px}
+.photo-ring{width:min(320px,70vw);aspect-ratio:1;border-radius:50%;padding:5px;background:linear-gradient(135deg,var(--a1),var(--a2));box-shadow:var(--shadow)}
+.photo-ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;border:5px solid var(--bg);background:var(--bg2)}
+.hero-badges{display:flex;flex-direction:column;gap:8px;width:min(360px,100%)}
+.hero-badges span{padding:9px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-size:.85rem;font-weight:500;text-align:center}
 .scroll-hint{position:absolute;bottom:20px;left:50%;width:24px;height:38px;border:2px solid var(--line);border-radius:14px}
 .scroll-hint span{position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--a1);animation:wheel 1.8s infinite}
 @keyframes wheel{to{transform:translateY(12px);opacity:0}}
@@ -191,5 +187,5 @@ footer{width:min(var(--maxw),calc(100% - 40px));margin:60px auto 0;padding:26px 
   .project.featured .thumb{min-height:0;height:220px}
   .scroll-hint{display:none}
 }
-@media(max-width:520px){.c2{right:0}.swatches{display:none}.chip{font-size:.72rem}.cv-frame{height:65vh}.projects,.awards{grid-template-columns:1fr}}
+@media(max-width:520px){.swatches{display:none}.cv-frame{height:65vh}.projects,.awards{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
