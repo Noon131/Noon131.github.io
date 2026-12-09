@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mubas Sera Noon | Portfolio</title>
+<meta name="description" content="Portfolio of Mubas Sera Noon, CSE student at Daffodil International University and researcher at QRARG.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="logo">Noon<span>.</span></a>
+  <button class="menu-btn" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')">☰</button>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#awards">Awards</a>
+    <a href="#projects">Projects</a>
+    <a href="#cv">CV</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Hi, I'm</p>
+    <h1>Mubas Sera Noon</h1>
+    <p class="role">CSE (AI major) @ Daffodil International University · Research Assistant @ DazDream Technologies · QRARG</p>
+    <p class="lead">I build things that sit between hardware and people: smart health devices, networks, simulations and playful web apps.</p>
+    <div class="badges">
+      <span>🏆 AI4BD Tech Carnival 2025 Champion</span>
+      <span>🥇 Bangladesh ICT &amp; Innovation Awards 2025 (Merit)</span>
+    </div>
+    <div class="cta">
+      <a href="#cv" class="btn primary">View CV</a>
+      <a href="assets/cv.pdf" download="Mubas_Sera_Noon_CV.pdf" class="btn">⬇ Download CV</a>
+      <a href="#projects" class="btn ghost">See Projects</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img src="assets/photo.jpg" alt="Mubas Sera Noon" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'avatar',textContent:'MSN'}))">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About me</h2>
+  <div class="about-grid">
+    <div>
+      <p>I'm a 4th-year <strong>Computer Science &amp; Engineering</strong> student at Daffodil International University (DIU), majoring in <strong>Artificial Intelligence</strong>, a <strong>Research Assistant at DazDream Technologies</strong> and a member of the <strong>Quantum Robotics and Automation Research Group (QRARG)</strong>. I enjoy solving real-world problems, working with data and designing systems. My final-year work, <em>AMMAU</em>, is a Raspberry Pi based smart medicine dispenser with Bangla/English voice alerts and insulin dose support.</p>
+      <h3 class="sub">Education</h3>
+      <ul class="timeline">
+        <li><strong>B.Sc. in CSE</strong>, Daffodil International University <span>2023 – 2026 · Avg SGPA 3.65</span></li>
+        <li><strong>HSC (Science)</strong>, Mymensingh Govt College <span>GPA 5.00</span></li>
+        <li><strong>SSC (Science)</strong>, Vidyamoyee Govt Girls High School <span>GPA 5.00</span></li>
+      </ul>
+      <h3 class="sub">Research</h3>
+      <ul class="timeline">
+        <li>Insulin dose prediction for diabetic patients integrated with a medication management system <span>Ongoing</span></li>
+        <li>Interactive digital learning tool for early childhood education <span>Ongoing</span></li>
+      </ul>
+    </div>
+    <div class="skills">
+      <h3>Skills</h3>
+      <ul>
+        <li>C / C++</li><li>Java</li><li>Python</li><li>SQL / MySQL</li><li>HTML · CSS · JavaScript</li><li>Flask · FastAPI</li><li>Flex &amp; Bison</li><li>OpenGL</li><li>Raspberry Pi &amp; IoT</li><li>Cisco Packet Tracer</li><li>Data Structures</li><li>OOP</li><li>DBMS</li><li>Operating Systems</li><li>Computer Networks</li></ul>
+      <h3 class="sub">Languages</h3>
+      <ul><li>Bengali (Native)</li><li>English (Fluent)</li><li>Hindi (Basic)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section id="awards">
+  <h2>Awards &amp; Achievements</h2>
+  <div class="cards awards">
+    <div class="card"><div class="ic">🥇</div><h3>Bangladesh ICT &amp; Innovation Awards 2025</h3><p>Merit Award</p></div>
+    <div class="card"><div class="ic">💡</div><h3>Patent Idea Competition 2025</h3><p>Research project showcase</p></div>
+    <div class="card"><div class="ic">🏆</div><h3>AI4BD Tech Carnival 2025</h3><p>Champion</p></div>
+    <div class="card"><div class="ic">🎖️</div><h3>IEB Poster Presentation</h3><p>Champion</p></div>
+    <div class="card"><div class="ic">🧩</div><h3>Unlock The Algorithm Programming Contest</h3><p>Finalist</p></div>
+    <div class="card"><div class="ic">☁️</div><h3>AWS Academy Graduate</h3><p>Cloud Foundations badge</p></div>
+    <div class="card"><div class="ic">🤝</div><h3>Volunteering</h3><p>DIU Job Utshob 2025 · DIU Science Olympiad 2024</p></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="filters">
+    <button class="active" data-f="all">All</button>
+    <button data-f="hardware">IoT / Hardware</button>
+    <button data-f="web">Web</button>
+    <button data-f="systems">Systems</button>
+    <button data-f="graphics">Graphics</button>
+    <button data-f="network">Networking</button>
+    <button data-f="ai">AI / ML</button>
+  </div>
+  <div class="cards projects">
+    <article class="card project" data-cat="hardware web">
+      <img src="https://raw.githubusercontent.com/Noon131/Smart-Medicine-Dispenser/HEAD/assets/prototype.jpg" alt="AMMAU prototype" loading="lazy">
+      <h3>AMMAU: Smart Medicine Dispenser</h3>
+      <p>Six-compartment dispenser on Raspberry Pi 4 with Hall-effect lid sensors, Bangla/English voice alerts and a basal insulin dose screen. Final-year &amp; QRARG research project.</p>
+      <div class="tags"><span>Raspberry Pi</span><span>Flask</span><span>HTML/JS</span></div>
+      <a href="https://github.com/Noon131/Smart-Medicine-Dispenser" target="_blank" rel="noopener">GitHub →</a>
+    </article>
+    <article class="card project" data-cat="web">
+      <img src="https://raw.githubusercontent.com/Noon131/NoteVerse/HEAD/icon-512.png" alt="NoteVerse" loading="lazy" class="contain">
+      <h3>NoteVerse</h3>
+      <p>Themed notes PWA with PIN-locked notes, sticky board, mood calendar, Bangla voice notes, focus timer, mini-games and offline support.</p>
+      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PWA</span></div>
+      <a href="https://github.com/Noon131/NoteVerse" target="_blank" rel="noopener">GitHub →</a>
+    </article>
+    <article class="card project" data-cat="systems">
+      <img src="https://raw.githubusercontent.com/Noon131/Distributed-Task-Scheduler/HEAD/docs/dashboard.png" alt="Scheduler dashboard" loading="lazy">
+      <h3>Distributed Task Scheduler</h3>
+      <p>Terminal-based, resource-aware, preemptive priority scheduler simulation with a live dashboard of CPU, RAM and storage.</p>
+      <div class="tags"><span>Python</span><span>Threads</span><span>OS concepts</span></div>
+      <a href="https://github.com/Noon131/Distributed-Task-Scheduler" target="_blank" rel="noopener">GitHub →</a>
+    </article>
+    <article class="card project" data-cat="graphics">
+      <img src="https://raw.githubusercontent.com/Noon131/A-Rainy-Day-at-DIU/HEAD/assets/screenshot.png" alt="A Rainy Day at DIU" loading="lazy">
+      <h3>A Rainy Day at DIU</h3>
+      <p>Animated campus scene drawn only with OpenGL primitives: rain, lightning, a moving car and the AB4 building. CSE-412 Computer Graphics Lab.</p>
+      <div class="tags"><span>C++</span><span>OpenGL</span><span>GLUT</span></div>
+      <a href="https://github.com/Noon131/A-Rainy-Day-at-DIU" target="_blank" rel="noopener">GitHub →</a>
+    </article>
+    <article class="card project" data-cat="network">
+      <img src="https://raw.githubusercontent.com/Noon131/Hotel-Management-Network/HEAD/IMG/project%20ss.jpg" alt="Hotel network topology" loading="lazy">
+      <h3>Hotel Management Network</h3>
+      <p>Complete multi-floor hotel network designed and simulated in Cisco Packet Tracer with VLANs and subnets per zone. CSE-321 team project.</p>
+      <div class="tags"><span>Cisco Packet Tracer</span><span>VLAN</span><span>Subnetting</span></div>
+      <a href="https://github.com/Noon131/Hotel-Management-Network" target="_blank" rel="noopener">GitHub →</a>
+    </article>
+
+    <article class="card project" data-cat="ai web">
+      <div class="ph">💵</div>
+      <h3>VisionPay Terminal</h3>
+      <p>AI Dev Fest 2026 hackathon (Team QRARG-AKI): camera-based, Bangla-voice web app for cash counting, fake note screening and NID/passport/receipt text extraction.</p>
+      <div class="tags"><span>FastAPI</span><span>EasyOCR</span><span>MongoDB</span></div>
+    </article>
+    <article class="card project" data-cat="ai">
+      <div class="ph">🤖</div>
+      <h3>QRARG-AKI Zero-Code AutoML</h3>
+      <p>A tool that lets anyone build machine learning models without writing any code.</p>
+      <div class="tags"><span>AutoML</span><span>Machine Learning</span></div>
+    </article>
+    <article class="card project" data-cat="systems">
+      <div class="ph">🧾</div>
+      <h3>Chatbot Scripting Language Compiler</h3>
+      <p>Compiler for a DIU Super Shop chatbot scripting language, with lexical analysis and parsing. Team of 5.</p>
+      <div class="tags"><span>Flex</span><span>Bison</span><span>C</span></div>
+    </article>
+    <article class="card project" data-cat="web">
+      <div class="ph">🛒</div>
+      <h3>DIU Super Shop Management System</h3>
+      <p>Inventory, billing and sales reporting system with a MySQL database and HTML/CSS frontend. Team of 5.</p>
+      <div class="tags"><span>MySQL</span><span>HTML</span><span>CSS</span></div>
+    </article>
+    <article class="card project" data-cat="systems">
+      <div class="ph">🌱</div>
+      <h3>Carbon Emission Calculator</h3>
+      <p>Object-oriented Java app that calculates carbon emissions from user input.</p>
+      <div class="tags"><span>Java</span><span>OOP</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- CV -->
+<section id="cv">
+  <h2>Curriculum Vitae</h2>
+  <p class="muted">View my CV below or download it as a PDF.</p>
+  <div class="cv-actions">
+    <a href="assets/cv.pdf" download="Mubas_Sera_Noon_CV.pdf" class="btn primary">⬇ Download CV (PDF)</a>
+    <a href="assets/cv.pdf" target="_blank" rel="noopener" class="btn">Open in new tab ↗</a>
+  </div>
+  <div class="cv-frame">
+    <object data="assets/cv.pdf#view=FitH" type="application/pdf">
+      <p class="muted center">Your browser can't show the PDF here. <a href="assets/cv.pdf" download>Download the CV</a> instead.</p>
+    </object>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Get in touch</h2>
+  <p class="muted">Open to research collaboration, internships and interesting projects.</p>
+  <div class="contact-links">
+    <a href="mailto:noontasnim131@gmail.com" class="btn">✉ Email</a>
+    <a href="https://github.com/Noon131" target="_blank" rel="noopener" class="btn">GitHub</a>
+    <a href="https://www.linkedin.com/in/mubas-sera-noon-35a5b4343/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="yr"></span> Mubas Sera Noon · Built with HTML &amp; CSS · Hosted on GitHub Pages</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.filters button').forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  const f = b.dataset.f;
+  document.querySelectorAll('.project').forEach(p => {
+    p.style.display = (f === 'all' || p.dataset.cat.split(' ').includes(f)) ? '' : 'none';
+  });
+}));
+document.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => document.body.classList.remove('menu-open')));
+</script>
+</body>
+</html>
